@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
-const Button = ({ text, style, to = '/contact-us' }) => {
+const Button = ({ text, style, to = '/contact us' }) => {
   return (
     <Link to={to}>
       <button

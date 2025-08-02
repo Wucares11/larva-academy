@@ -13,12 +13,14 @@ import Courserega from './pages/Courserega'
 import Courseregb from './pages/Courseregb'
 import Courseregc from './pages/Courseregc'
 import Carddetail from './pages/Carddetail'
+import ScrollToTop from './component/ScrollToTop'
 
 const App = () => {
   return (
     <>
     
     <BrowserRouter>
+      <ScrollToTop/>
     <Routes>
       <Route path='/' element={<Home/>}/>
       <Route path='/contact us' element={<Contact/>}/>
